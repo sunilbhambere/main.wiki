@@ -135,7 +135,3 @@ Validate the new touchfile settings.
 **Note** :- These are tuneables, and as such discovering the optimum values for any given environment may require experimentation.  As with any tuning operation, best practice is keep records, monitor stability, and adjust (increase or decrease) as necessary.
 
 
-Ref: 
-
-https://isearch.veritas.com/internal-search/en_US/article.100053143.html  \
-https://isearch.veritas.com/internal-search/en_US/article.100060924.html
